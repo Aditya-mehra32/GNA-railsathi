@@ -1,0 +1,12 @@
+{
+  "TRAIN": { "token": "TRAIN", "clip": "TRAIN_SIGN", "duration": 0.9 },
+  "ARRIVE": { "token": "ARRIVE", "clip": "ARRIVE_SIGN", "duration": 0.8 },
+  "PLATFORM": { "token": "PLATFORM", "clip": "PLATFORM_SIGN", "duration": 0.6 },
+  "DELAY": { "token": "DELAY", "clip": "DELAY_SIGN", "duration": 0.8 },
+  "DIGIT_0": { "token": "0", "clip": "DIGIT_0", "duration": 0.45 },
+  "DIGIT_1": { "token": "1", "clip": "DIGIT_1", "duration": 0.45 },
+  "DIGIT_2": { "token": "2", "clip": "DIGIT_2", "duration": 0.45 },
+  "DIGIT_3": { "token": "3", "clip": "DIGIT_3", "duration": 0.45 },
+  "DIGIT_4": { "token": "4", "clip": "DIGIT_4", "duration": 0.45 },
+  "DIGIT_5": { "token": "5", "clip": "DIGIT_5", "duration": 0.45 }
+}

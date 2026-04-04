@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>PAS ISL Avatar — Web</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="left">
+        <h1>Station Display — ISL Avatar (Web)</h1>
+        <form id="announceForm" onsubmit="return false;">
+          <label for="announce">Announcement</label>
+          <input id="announce" type="text" value="Train 123 arriving platform 5" />
+          <div class="controls">
+            <button id="playBtn" type="button">Play</button>
+            <button id="fallbackBtn" type="button">Play Template</button>
+          </div>
+        </form>
+        <div id="caption" class="caption" aria-live="polite"></div>
+        <p class="note">Place your GLB at <code>public/models/avatar.glb</code> or update the path in <code>app.js</code>.</p>
+      </section>
+      <section class="right">
+        <div id="canvasContainer" class="canvas"></div>
+      </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
